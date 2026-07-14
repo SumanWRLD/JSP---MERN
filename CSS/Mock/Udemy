@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Udemy</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        .navbar {
+            position: sticky;
+        }
+
+        .navimg {
+            height: 50px;
+            width: 50px;
+        }
+
+        .catagories {
+            text-decoration: none;
+            color: black;
+            margin-right: 25px;
+            margin-left: 25px;
+        }
+
+        .srch {
+            width: 550px;
+            border-radius: 25px;
+            margin-left: 50px;
+        }
+
+        .btun {
+            background-color: white;
+            color: black;
+            border: 2px solid;
+            margin-left: 10px;
+
+        }
+
+        .btn2 {
+            background-color: rgb(18, 18, 18);
+            color: rgb(244, 236, 236);
+            border: 2px solid;
+
+        }
+
+        .btnss {
+            display: flex;
+            gap: 5px;
+        }
+
+        .hero-card {
+            height: 350px;
+            width: 100%;
+            padding: 20px;
+            color: white;
+            background-color: black;
+            position: relative;
+        }
+
+        .course-details {
+            position: absolute;
+            left: 50px;
+            top: 50px;
+            height: 296px;
+            width: 820px;
+        }
+
+        .rating {
+            display: flex;
+        }
+
+        .rating-dtl {
+            height: 20px;
+            width: 75px;
+            background-color: red;
+        }
+
+        .dtl1 {
+            height: 20px;
+            width: 75px;
+            background-color: blue;
+            display: grid;
+            place-items: center;
+        }
+
+        .dtl2 {
+            height: 20px;
+            width: 75px;
+            background-color: green;
+            display: grid;
+            place-items: center;
+        }
+
+        .course-card{
+            position: absolute;
+            right: 30px;
+            top: 30px
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary bar-s">
+        <div class="container-fluid">
+            <img class="navbar-brand navimg"
+                src="https://frontends.udemycdn.com/frontends-marketplace-experience/staticx/udemy/images/v7/logo-udemy.svg"
+                alt="">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+            <a href="#" class="catagories">Explore</a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2 srch" type="search" placeholder="Search" aria-label="Search" />
+                </form>
+            </div>
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-items">
+                    <a class="nav-link active" aria-current="page" href="#">Plan & Pricing</a>
+                </li>
+                <li class="nav-items">
+                    <a class="nav-link active" aria-current="page" href="#">Udamy Business</a>
+                </li>
+                <li class="nav-items">
+                    <a class="nav-link active" aria-current="page" href="#">Teach on Udamy</a>
+                </li>
+                <li class="nav-items">
+                    <a class="nav-link active" aria-current="page" href="#"><i class="bi bi-cart"></i></a>
+                </li>
+                <div class="btnss">
+                    <button class="btn btn2">Login</button>
+                    <button class="btn bun2">Sign Up</button>
+                    <button class="btn btn2"> <i class="bi bi-globe2"></i></button>
+                </div>
+        </div>
+    </nav>
+
+
+    <div class="container-fluid hero-card">
+        <div class="course-details">
+            <!-- <div class="pages-folder">
+                    <a href="">Office Productivity</a>
+                    <a href="">Other Office Productivity</a>
+                    <a href="">Artificial Intelligence(AI)</a>
+            </div> -->
+            <h1 class="hero-main-heading">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Provident, maxime?
+            </h1>
+
+            <div>
+                <h4 class="hero-main-details">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, quas.
+                </h4>
+            </div>
+
+            <div class="rating">
+                <div class="rating-dtl dtl1 me-2">Best seller</div>
+                <div class="rating-dtl dtl2 me-2">Hot&New</div>
+                <div class="rating-display">
+                    <span>4.5⭐</span>
+                    <span>(489 Students)</span>
+                </div>
+            </div>
+
+            <div class="creator-details">
+                <h6>created by, xys</h6>
+            </div>
+
+            <div class="vid-details">
+                <span>Last Updated 1/2024</span>
+                <span>English</span>
+                <span>Sub: Eng, Hindi</span>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="card" style="width: 18rem;">
+            <img src="..." class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                    card’s content.</p>
+                <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+    </div>
+        </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .card {
+            height: auto;
+            width: 350px;
+            background-color: white;
+            margin: 50px auto;
+            border-radius: 10px;
+            padding: 20px;
+            border: 2px solid orange;
+        }
+
+        .image {
+            height: 300px;
+            width: 300px;
+            border: 2px solid orange;
+            border-radius: 10px;
+        }
+
+        .image img {
+            margin-left: 15px;
+            width: 265px;
+            height: auto ;
+            margin-top: 90px;
+            margin-bottom: 90px;
+        }
+
+        .details {
+            padding: 10px;
+        }
+
+        .brand {
+            font-size: 20px;
+            font-weight: bold;
+
+        }
+
+        .rating {
+            color: orange;
+        }
+
+        .price {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .delivery {
+            font-size: 14px;
+            margin-bottom: 12px;
+            color:gray;
+        }
+        .date{
+            font-size: 16px;
+            color: black;
+            font-weight: 500;
+        }
+
+        .add-cart {
+            width: 100%;
+            padding: 10px;
+            background: yellow;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        button:hover {
+            background: orange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="image">
+            <img src="https://m.media-amazon.com/images/I/61hFIgg13xL._AC_UL480_FMwebp_QL65_.jpg">
+        </div>
+
+        <div class="details">
+            <p class="brand">Nike</p>
+            <p class="title">Men's Court Vision Low Sneakers</p>
+            <p class="rating">4.1⭐ (25)</p>
+            <p class="price">₹5,695</p> 
+            <p class="delivery">₹80 delivery <span class="date">Fri, 23 Jan</span> </p>
+            <button class="add-cart">Add to cart</button>
+        </div>
+    </div>
+
+</body>
+</html>

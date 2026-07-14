@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="root">
+
+    </div>
+    
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <script>
+        let h1Tag = React.createElement('h1',{id:'h1-tag',key:1},'Hello from react') ;
+        let divTag = document.getElementById('root') ;
+        let rootEle = ReactDOM.createRoot(divTag) ;
+        let ptag = React.createElement('p',{key:2},'I am paragraph tag') ;
+        let wrapper = React.createElement('div',{},[h1Tag,ptag]) ;
+        rootEle.render(wrapper) ;
+    </script>
+
+</body>
+</html>

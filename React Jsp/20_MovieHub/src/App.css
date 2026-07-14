@@ -1,0 +1,12 @@
+body{
+background-color: #d6d5d2
+}
+
+.card , .card {
+border-radius:12px;
+background-color:rgb(201, 200, 199)
+}
+
+#movie-list::-webkit-scrollbar{
+    display: none;
+}

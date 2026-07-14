@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        .block{
+            height: 100px;
+            width: 100px;
+            background-color: blueviolet;
+        }
+
+        .inline{
+            background-color: red;
+            height: 100px; /* we can not apply */
+        }
+
+        .dis-inline{
+            display: inline;
+        }
+        .dis-block{
+            display: block;
+            height: 100px;
+            width: 200px;
+        }
+        .dis-inline-block{
+            display: inline-block;
+        }
+        span{
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="block dis-inline">Display in CSS</h1>
+    <span class="inline dis-block">span element</span>
+    <h3 class="block dis-inline-block">block level</h3>
+    <span>Hello</span>
+</body>
+</html>

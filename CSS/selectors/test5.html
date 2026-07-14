@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body p{
+            color: blue;
+        }
+        div{
+            background-color: rgb(166, 54, 177);
+        }
+        section{
+            border:2px solid black;
+        }
+        [class]{
+            color: green;
+        }
+        p[class]{
+            color:orangered;
+        }
+        p[class = "text-red"]{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Attribute selector</h1>
+
+    <div>
+        <h1>h1 inside div</h1>
+        <p class="mt">p1 inside div</p>
+        <h3 class="bt">h3 inside div</h3>
+        <p>p2 inside div</p>
+        <section>
+            <h3>section h3 inside div</h3>
+            <p class="mt">section p1 inside div</p>
+            <p class="text-red">section p2 inside div</p>
+        </section>
+        <p>p3 inside div</p>
+    </div>
+    <span class="text-red">This is a span</span>
+    <p class="text-red">Outer p2</p>
+    <p>Outer p3</p>
+    <h5>Outer h5</h5>
+</body>
+</html>

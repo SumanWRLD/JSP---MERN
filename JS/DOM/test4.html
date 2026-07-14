@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Event Handling</h1>
+
+    <button onclick="menShop()">Click here</button>
+    <button id="elec-shop">Click here</button>
+    <button id="watch-shop"">Click here</button>
+
+    <script>
+        function menShop(){
+            document.title = "Online men's shopping "
+        }
+
+        let eleBtn = document.getElementById('elec-shop') ;
+        let watchBtn = document.getElementById('watch-shop') ;
+
+        eleBtn.onclick = function() {
+            document.title =  "Online electronics shoppiing "
+        }
+
+        function watchShop(){
+            document.title = "Online watch shopping"
+        }
+        watchBtn.addEventListener('click',watchShop)
+    </script>
+</body>
+
+
+
+</html>

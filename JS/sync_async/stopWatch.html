@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bg-warning {
+            background: linear-gradient(45deg, rgb(26, 59, 59), rgb(255, 197, 8));
+        }
+        img {
+            height: 200px;
+            width: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar bg-dark ">
+        <div class="container-fluid">
+            <span class="navbar-text navbar-brand ">
+                DOM
+            </span>
+        </div>
+    </nav>
+
+    <section class="container-fluid mt-5">
+        <div class="row">
+            <div class="col-4 m-auto">
+                <div class="card text-center">
+                    <div class="card-header bg-dark text-white">
+                        <h3>Stop Watch</h3>
+                    </div>
+                    <div class="card-body">
+                        <h4 id="time-ele"></h4>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-danger" id="start-btn">Start</button>
+                        <button class="btn btn-primary" id="stop-btn">Stop</button>
+                        <button class="btn btn-success" id="reset-btn">Reset</button>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+        <script>
+            let timeEle = document.getElementById('time-ele');
+            let startBtn = document.getElementById('start-btn');
+            let stopBtn = document.getElementById('stop-btn');
+            let resetBtn = document.getElementById('reset-btn')
+            timeEle.textContent = "00:00:00" ;
+            let sec = 3660 ;
+            let x = null;
+            
+
+            function timerFunc(sec){
+                let mins = (Math.floor(sec/60)) ;
+                let secs = sec%60 ;
+                let hrs = Math.floor(mins/60) ;
+                mins = (Math.floor(sec/60))%60 ;
+                mins = mins<10? '0' + mins : mins ;
+                hrs = hrs<10? '0' + hrs : hrs ;
+                secs = secs<10? '0' + secs : secs ;
+
+
+                console.log(`${mins}:${secs}`);
+                
+                return `${hrs}:${mins}:${secs}`
+            }
+
+            startBtn.addEventListener('click', function(){
+                if(x) return ;
+                x = setInterval(function(){
+                    sec++ ;
+                    timeEle.textContent = timerFunc(sec) ;
+                },1000)
+            })
+
+            stopBtn.addEventListener('click', function(){
+                clearInterval(x) ;
+                x = null; 
+            })
+
+            resetBtn.addEventListener('click', function(){
+                clearInterval(x) ;
+                sec = 0 ;
+                timeEle.textContent = "00:00:00" ;
+            })
+            
+
+        </script>
+</body>
+
+</html>

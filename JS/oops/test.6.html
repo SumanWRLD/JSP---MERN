@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        class A{
+            a = 1 ;
+            b = 2 ;
+
+            static c = 100 ;
+        }
+
+        class B{
+            static main(){
+                let a1 = new A() ;
+                console.log(a1.a);
+                console.log(a1.b);
+
+                console.log(A.c);
+                let a2 = new A() ;
+                console.log(a2.a);
+                console.log(a2.b);
+
+                a2.a = 10 ;
+                console.log(a2.a);
+                
+
+                console.log(this);
+            }
+        }
+
+        B.main() ;
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .nav {
+            position: fixed;
+            background-color: black;
+            width: 100%;
+            height: 40px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+        }
+
+        a {
+            padding: 20px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .section {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            background-color: gray;
+            height: 400px;
+            width: 400px;
+            padding: 100px 0px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-radius: 1rem;
+        }
+
+        h1 {
+            text-align: center;
+            padding-bottom: 100px;
+        }
+
+        .btns{
+            height: 100px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            border: 1px solid white;
+            background-color: inherit;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            margin: 0px 30px;
+            padding: 0;
+            font-size: large;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: white;
+            color: black;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+        <a href="#">DOM</a>
+    </nav>
+
+    <section class="section"> 
+        <div class="box">
+            <h1>Counter : <span id="counter">0</span></h1>
+            <div class="btns">
+                <button  onclick="minus()"> ➖ </button>
+                <button  onclick="plus()"> ➕ </button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let counter = document.getElementById('counter');
+        let c = localStorage.getItem('count') ? localStorage.getItem('count') : 0;
+
+        counter.textContent = c;
+        function plus() {
+            c++;
+            localStorage.setItem('count', c)
+            counter.textContent = c;
+        }
+        function minus() {
+            if (c > 0) {
+                c--;
+                localStorage.setItem('count', c)
+                counter.textContent = c;
+            }
+        }
+    </script>
+</body>
+
+</html>

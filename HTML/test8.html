@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HTML Forms</title>
+</head>
+<body>
+    <h1>Forms</h1>
+    <form action="">
+        <fieldset>
+            <legend>Personal Info</legend>
+            <label for="usn">Enter username</label>
+        <input type="text" id="usn" name="usname">
+        <br>
+        <br>
+        <label for="pwd">Enter password</label>
+        <input type="password" name="pwd" id="pwd" minlength="6" maxlength="12"> 
+
+
+        <br><br>
+        <label for="email">Enter email</label>
+        <input type="email" name="email" id="email">
+        <br><br>
+
+        <label for="age">Enter age</label>
+        <input type="number" name="age" id="age" min="" max="25">
+        <br><br>
+
+        <label for="dob">Enter DOB</label>
+        <input type="date" name="dob" id="dob">
+        <br><br>
+
+        <label for="gender">Select gender</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="others" value="others">
+        <label for="others">Others</label>
+        <br><br>
+
+        </fieldset>
+        <fieldset>
+            <legend>Other Info</legend>
+
+        <label for="resume">Upload resume</label>
+        <input type="file" name="resume" id="resume">
+
+        <label for="city">Select city</label>
+        <select name="city" id="city">
+            <option value="blr">Banglore</option>
+            <option value="chn">Chennai</option>
+            <option value="bbsr">Bhubaneswar</option>
+        </select>
+        <br><br>
+
+        <label for="add">Address</label>
+        <textarea name="address" id="add"></textarea>
+        </fieldset>
+        <br><br>
+
+        <input type="checkbox" name="T&C" id="T&C" value="Agreed">
+        <label for="T&C">Agreed to Terms & Conditions</label>
+        <br><br>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>

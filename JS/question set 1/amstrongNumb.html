@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let num = 153 ;
+        function findLength(num){
+            return num.toString().length ;
+        }
+
+        function checkAmt(num){
+            let temp = num ;
+            let sum = 0 
+            while(num>0){
+                let dig = num % 10 ;
+                sum += dig ** findLength(temp) ;
+                num = Math.trunc(num /10) ;
+            }
+            return sum == temp ;
+        }
+        console.log(checkAmt(num));
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

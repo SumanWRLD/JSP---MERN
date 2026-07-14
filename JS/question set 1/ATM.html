@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function main(){
+            let amount = Number(prompt("Enter amount")) ;
+        if(amount<100){
+            console.log("The amount should be more than 100 ");
+            return ;
+        }
+
+        if (amount>= 2000)
+            {
+            console.log(`Number of 2000rs = ${Math.trunc(amount/2000)}`);
+            amount = amount%2000 ;
+            }
+        if (amount>= 500){
+            console.log(`Number of 500rs = ${Math.trunc(amount/500)}`);
+            amount = amount%500 ;
+        }
+        if (amount>= 200){
+            console.log(`Number of 200rs = ${Math.trunc(amount/200)}`);
+            amount = amount%200 ;
+        }
+        if (amount>= 100){
+            console.log(`Number of 100rs = ${Math.trunc(amount/100)}`);
+            amount = amount%100 ;
+        }
+
+        console.log(`Amount left : ${amount}rs`);
+        }
+        main() ;
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bg-warning {
+            background: linear-gradient(45deg, rgb(26, 59, 59), rgb(255, 197, 8));
+        }
+        img {
+            height: 200px;
+            width: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar bg-dark ">
+        <div class="container-fluid">
+            <span class="navbar-text navbar-brand ">
+                DOM
+            </span>
+        </div>
+    </nav>
+
+        <div class="row text-center m-auto ">
+            <div class="col-4 m-auto">
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Input Box</h2>
+
+                    </div>
+                    <div class="card-body">
+
+                        <div class="input-group mb-3">
+                            <button class="btn btn-outline-secondary" type="button" id="button-addon1" value="show" ><i class="bi bi-eye"></i></button>
+                            <input type="password" class="form-control" placeholder="" id="inp"
+                                aria-label="Example text with button addon" aria-describedby="button-addon1">
+                            </div>
+                            <span id="span">Show password</span>
+
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- <i class="bi bi-eye"></i> -->
+        <!-- <i class="bi bi-eye-slash"></i> -->
+
+        <script>
+            let checkbox = document.getElementById('checkbox')
+            let input = document.getElementById('inp')
+            let btn=document.getElementById("button-addon1")
+            let sapn = document.getElementById('span')
+
+            btn.addEventListener('click',function(e){
+
+                if (btn.value == "show") {
+                    input.setAttribute('type',"text")
+                    btn.setAttribute('value',"hide")
+                    sapn.innerText="hide password"
+                    btn.innerHTML=`<i class="bi bi-eye-slash"></i> `
+                }else{
+                    input.setAttribute('type',"password")
+                    btn.setAttribute('value',"show")
+                    btn.innerHTML=`<i class="bi bi-eye"></i>`
+                    sapn.innerText="show password"
+                }
+                
+            })
+        </script>
+</body>
+
+</html>

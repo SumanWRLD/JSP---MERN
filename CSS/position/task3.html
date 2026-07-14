@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z-index</title>
+    <style>
+        .container {
+            position: relative;
+            width: 700px;
+            height: 800px;
+            border: 2px solid black;
+            margin: 20px auto;
+            background-color: lightgoldenrodyellow;
+        }
+        .square {
+            width:135px;
+            height: 135px;
+            position: absolute;
+            border: 1px solid black;
+        }
+
+        .rect {
+            width: 250px;
+            height: 150px;
+            position: absolute;
+            border: 1px solid;
+        }
+
+        .box1 {
+            top: 10px;
+            left: 10px;
+            z-index: 7;
+            background-color: rebeccapurple;
+        }
+
+        .box2 {
+            top: 130px;
+            left: 130px;
+            z-index: 6;
+            background-color: orange;
+        }
+        .box3 {
+            top: 130px;
+            right: 130px;
+            z-index: 4;
+            background-color: blue;
+        }
+
+        .box4 {
+            top: 10px;
+            right: 10px;
+            z-index: 3;
+            background-color: red;
+        }
+
+        .box5 {
+            top: 220px;
+            left: 220px;
+            z-index: 5;
+            background-color: green;
+        }
+        .box6 {
+            top: 310px;
+            left: 280px;
+            z-index: 6;
+            background-color: lightgreen;
+            width: 130px;
+            height: 200px;
+        }
+
+        .box7 {
+            top: 450px;
+            left: 220px;
+            z-index: 5;
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="container">
+        <div class="square box1"></div>
+        <div class="square box2"></div>
+        <div class="square box3"></div>
+        <div class="square box4"></div>
+        <div class="rect box5"></div>
+        <div class="rect box6"></div>
+        <div class="rect box7"></div>
+    </section>
+</body>
+
+</html>

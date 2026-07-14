@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            color: white;
+            box-sizing: border-box;
+        }
+
+        body{
+            margin: 0px;
+            margin-top: 20px;
+            color: white;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: center;
+        }
+        .container{
+            background-color: black;
+            height: 670px;
+            width: 620px;
+            position: relative;
+        }
+
+        .key-container{
+            position: absolute;
+            bottom: 12px;
+            left: 9px;
+            height: 600px;
+            width: 600px;
+            margin: auto;
+            background-color:black;
+            display: grid;
+            gap: 1px;
+            grid-template-columns: repeat(4,150px);
+            grid-template-rows: repeat(5,120px);
+        }
+        
+        
+        .zero{
+            background-color: grey;
+            grid-column: 1/3;
+        }
+
+
+        .key{
+            text-align: center;
+            background-color: gray;
+        }
+
+        .oprtrs{
+            background-color: rgb(90, 89, 89);
+        }
+        .sub{
+            grid-column: 4/5;
+            grid-row: 2/3;
+        }
+
+        .add{
+            grid-column: 4/5;
+            grid-row: 3/4;
+        }
+
+        .inp{
+            position: absolute ;
+            right: 0px ;
+            width: 100%;
+            height: 59px;
+            background-color: black;
+            border: none ;
+            text-align: end;
+            font-size: xx-large;
+        }
+        input{
+            behavior: none;
+        }
+
+        input::placeholder{
+            font-size: xx-large;
+            text-align: end;
+            color: white;
+        }
+
+        button{
+            border: none;
+            height: 100%;
+            width: 100%;
+            font-size: xx-large;
+        }
+        .AC{
+            grid-column: 1/3;
+        }
+        .eql{
+            grid-row: 4/6;
+            grid-column: 4/5;
+        }
+
+        button{
+            background-color: gray;
+        }
+        .btn-AC{
+            background-color: red;
+        }
+        .but-eql{
+            background-color:blue;
+        }
+        .but-oprtr{
+            background-color: rgb(65, 63, 63);
+        }
+        button:hover{
+            background-color: rgb(87, 86, 86);
+        }
+        .btn-AC:hover{
+            background-color: rgb(214, 5, 5);
+        }
+        .but-eql:hover{
+            background-color:rgb(1, 1, 181);
+        }
+        .but-oprtr:hover{
+            background-color: rgb(34, 34, 34);
+        }
+        input[type=number]::-webkit-inner-spin-button,
+        input[type=number]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <input class="inp" type="number" name="" id="" placeholder="0">
+        <div class="key-container">
+            <div class="key AC"><button class="btn-AC">AC</button></div>
+            <div class="key oprtrs divid"><button class="but-oprtr">/</button></div>
+            <div class="key oprtrs mul"><button class="but-oprtr">x</button></div>
+            <div class="key oprtrs sub"><button class="but-oprtr">-</button></div>
+            <div class="key oprtrs add"><button class="but-oprtr">+</button></div>
+            <div class="key eql"><button class="but-eql">=</button></div>
+            <div class="key num"><button class="but-num">7</button></div>
+            <div class="key num"><button class="but-num">8</button></div>
+            <div class="key num"><button class="but-num">9</button></div>
+            <div class="key num"><button class="but-num">4</button></div>
+            <div class="key num"><button class="but-num">5</button></div>
+            <div class="key num"><button class="but-num">6</button></div>
+            <div class="key num"><button class="but-num">1</button></div>
+            <div class="key num"><button class="but-num">2</button></div>
+            <div class="key num"><button class="but-num">3</button></div>
+            <div class="key zero"><button class="but-zero">0</button></div>
+            <div class="key dot"><button class="but-num">.</button></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+import React from 'react'
+import 'bootstrap/dist/css/bootstrap.min.css'
+import Counter from './components/Counter'
+import User from './components/User'
+
+
+
+function App(){
+  return(
+    <>
+      <Counter />
+    </>
+  )
+}
+
+export default App

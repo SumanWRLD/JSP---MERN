@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        class A{
+            a = 10 ;
+            static b = 20 ;
+        }
+
+        let obj1 = new A() ;
+        console.log(obj1.a);
+        console.log(A.b);
+        
+        let obj2 = new A() ;
+        console.log(obj2.a)
+        obj2.a = 30 ;
+        console.log(obj1.a , obj2.a);
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

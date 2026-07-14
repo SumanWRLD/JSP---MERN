@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function main() {
+            let n = 55; // input number 
+            let fn = 0;
+            let sn = 1;
+            let temp ;
+
+
+            while (true) {
+                temp = fn+sn;
+                if (temp == n || n == 0) {
+                    console.log(`${n} is a fibonacci`);
+                    break ;
+                }
+                if(temp>n)
+                {
+                    console.log(`${n} is not a fibonacci`);
+                    break ;
+                } 
+                
+
+                fn = sn;
+                sn = temp;
+            }
+        }
+        main() ;
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

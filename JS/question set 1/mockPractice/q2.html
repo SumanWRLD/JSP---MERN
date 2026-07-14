@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script>
+        function main() {
+            let num = Number(prompt("Enter a number to check wheather it is prime or not "));
+            function printPrime(n){
+                if(n<2){
+                    return ;
+                }
+                else if(n==2){
+                    console.log(n);
+                }
+                else{
+                    console.log(2) ;
+                    for(let i = 3 ; i<=n ;i++){
+                        let isPrime = true ;
+                        for(let j = 2; j<= Math.trunc(i/2) ; j++){
+                            if(i%j == 0 ){
+                                isPrime = false ;
+                                break ;
+                            }
+                        }
+                        if(isPrime){
+                            console.log(i) ;
+                        }
+                    }
+                }
+            }
+            printPrime(num) ;
+        }
+        main();
+    </script>
+</head>
+
+<body>
+    <h1>check prime or not </h1>
+</body>
+
+</html>

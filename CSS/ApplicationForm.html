@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Caretaker Application Form</title>
+    <style>
+        body {
+            background-image: url(../assets/7339024.jpg);
+            background-size: cover;
+            color: #1F2A44;
+            display: flex;
+            justify-content: center;
+        }
+
+        form {
+            width: 600px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 12px;
+        }
+
+        fieldset {
+            border: 1px solid blueviolet;
+            padding: 15px;
+            margin-bottom: 15px;
+
+        }
+
+        legend {
+            font-weight: bold;
+            color: blueviolet;
+        }
+
+        label,td {
+            display: inline-block;
+            width: 150px;
+            margin-top: 10px;
+        }
+        .radio-label{
+            width: auto;
+            cursor: pointer;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 300px;
+            padding: 5px;
+            margin-top: 10px;
+            border: 1px solid blueviolet;
+            color:blueviolet;
+        }
+
+
+        input[type="radio"] {
+            display: inline-block;
+            width: 10px;
+            cursor: pointer;
+        }
+
+
+
+        span {
+            font-size: 12px;
+            color: blueviolet ;
+            margin-left: 150px;
+            display: block;
+        }
+
+        table span {
+            margin-left: 0;
+        }
+
+        textarea{
+            resize: none;
+        }
+
+
+        .btn {
+            padding: 8px 18px;
+            background-color: orangered;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background-color: orange;
+            border: 1px solid blueviolet;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form>
+        <fieldset>
+            <legend>Caretaker Details</legend>
+
+            <label>Full Name:</label>
+            <input type="text" minlength="5" maxlength="30" required>
+            <span>(5–30 characters)</span>
+
+            <label>Age:</label>
+            <input type="number" min="18" max="45" required>
+            <span>(18–45 years)</span>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" id="male" value="male" required>
+            <label class="radio-label" for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female" required>
+            <label class="radio-label" for="female">Female</label>
+            <input type="radio" name="gender" id="other" value="other" required>
+            <label class="radio-label" for="other">Other</label>
+            <br>
+
+            <label>Contact Number:</label>
+            <input type="tel" minlength="10" maxlength="10" required>
+            <span>(10 digits)</span>
+            <label>Alternate Number:</label>
+            <input type="tel" minlength="10" maxlength="10">
+            <span>(Optional)</span>
+            <label>Experience (Years):</label>
+            <input type="number" min="0" max="20" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Location Detail</legend>
+
+            <h4>Permanent Location</h4>
+
+            <table cellpadding="1">
+                <tr>
+                    <td>House / Street</td>
+                    <td>
+                        <input type="text" minlength="5" maxlength="50" required>
+                        <span>(5–50 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>City / Town</td>
+                    <td>
+                        <input type="text" minlength="5" maxlength="30" required>
+                        <span>(5–30 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>District</td>
+                    <td>
+                        <input type="text" minlength="3" maxlength="30" required>
+                        <span>(3–30 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>State</td>
+                    <td>
+                        <input type="text" minlength="3" maxlength="30" required>
+                        <span>(3–30 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>PIN Code</td>
+                    <td>
+                        <input type="text" minlength="6" maxlength="6"required >
+                        <span>(6 digits)</span>
+                    </td>
+                </tr>
+            </table>
+
+
+            <h4>Current Location</h4>
+
+            <table cellpadding="8">
+                <tr>
+                    <td>House / Street</td>
+                    <td>
+                        <input type="text" minlength="5" maxlength="50" required>
+                        <span>(5–50 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>City / Town</td>
+                    <td>
+                        <input type="text" minlength="5" maxlength="30" required>
+                        <span>(5–30 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>District</td>
+                    <td>
+                        <input type="text" minlength="3" maxlength="30" required>
+                        <span>(3–30 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>State</td>
+                    <td>
+                        <input type="text" minlength="3" maxlength="30" required>
+                        <span>(3–30 characters)</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>PIN Code</td>
+                    <td>
+                        <input type="text" minlength="6" maxlength="6" required>
+                        <span>(6 digits)</span>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Details</legend>
+
+            <label>ID Proof:</label>
+            <select required>
+                <option value="">-- Select ID Proof --</option>
+                <option value="Aadhaar Card">Aadhaar Card</option>
+                <option value="Voter ID">Voter ID</option>
+                <option value="DL">Driving License</option>
+                <option value="Passport">Passport</option>
+            </select>
+            <span>(Choose the type of ID)</span>
+
+            <label>Upload ID Proof:</label>
+            <input type="file" accept=".pdf,.jpg,.jpeg,.png">
+            <span>(PDF / JPG / PNG)</span>
+
+            <label>Passport Size Photo:</label>
+            <input type="file" accept=".jpg,.jpeg,.png">
+            <span>(Max size: 2MB)</span>
+
+            <label>Any Additional Information:</label>
+            <textarea rows="3" maxlength="150"></textarea>
+            <span>(Optional, max 150 characters)</span>
+        </fieldset>
+
+        <input type="submit" value="Submit Application" class="btn">
+
+    </form>
+
+</body>
+
+</html>

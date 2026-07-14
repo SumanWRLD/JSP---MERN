@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bg-warning {
+            background: linear-gradient(45deg, rgb(26, 59, 59), rgb(255, 197, 8));
+        }
+
+        img {
+            height: 200px;
+            width: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar bg-dark ">
+        <div class="container-fluid">
+            <span class="navbar-text navbar-brand ">
+                DOM
+            </span>
+        </div>
+    </nav>
+
+    <section class="container-fluid">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-2 m-3">
+                                <form id="form-ele">
+                                <input type="checkbox" value="Js" name="course" id="js" class="form-check-input">
+                                <label>JavaScript</label>
+                                <br> <br>
+                                <input type="checkbox" value="React" name="course" id="rjs" class="form-check-input">
+                                <label>React js</label>
+                                <br> <br>
+                                <input type="checkbox" value="Node" name="course" id="Node" class="form-check-input">
+                                <label>Node js </label>
+                            </form>
+                            </div>
+
+                            <div class="col-9 m-3">
+                                <p id="p-js" style="visibility: hidden;">JavaScript is high lavule langue that use to craete
+                                Dynamc
+                                web pages
+                                Voluptas, consequatur.</p>
+                            <p id="p-rjs" style="visibility: hidden;">React JS is liblbary which is use to prevenrt re
+                                Rendineing and use of reUsable compomonet and it was deleloer by the Facebook Develeoper
+                                Voluptas, consequatur.</p>
+                            <p id="p-js" style="visibility: hidden;"> Node js is use to develoep by Backend of JS
+                                Voluptas, consequatur.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+
+    <script>
+        let para = document.querySelectorAll('p')
+        let form = document.getElementById('form-ele')
+        form.addEventListener('change', function selectCheckBox() {
+            let checkboxs = document.getElementsByName('course')
+            for (let i = 0; i < checkboxs.length; i++) {
+                if (checkboxs[i].checked) {
+                    para[i].style.visibility = "visible";
+                } else {
+                    para[i].style.visibility = "hidden";
+                }
+            }
+        })
+    </script>
+
+
+</body>
+
+</html>

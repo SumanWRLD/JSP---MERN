@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Students(sname,sid,birthYear){
+            console.log("I am inside fucc ctt")
+            this.sname = sname ;
+            this.sid = sid ;
+            this.dob = birthYear ;
+            this.calcAge = function(){
+                let age = 2026 - this.dob ;
+                console.log(`Age is ${age}`)
+            }
+        }
+
+        let g1 = new Students("Suman",101,2004) ;
+        console.log(g1);
+        g1.calcAge() ;
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

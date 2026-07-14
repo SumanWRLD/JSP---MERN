@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function main(){
+            let n = Number(prompt("Enter the number fibanacci number you want ")) ;
+            let s = 0 ;
+            let e = 1 ;
+            let temp = 0 ;
+            if (n <= 0) {
+            console.log("Invalid input");
+            return;
+            }
+
+            if(n==1){
+                console.log(s);
+                return ;
+            }
+            else if(n==2){
+                console.log(e);
+                return ;
+            }
+            else{
+                for(let i = 3 ;i<=n ; i++){
+                    temp = s+e ;
+                    s = e ;
+                    e = temp ;
+                }
+                console.log(e);
+                
+            }
+        }
+        main() ;
+    </script>
+</head>
+<body>
+    <h1>Nth number fibonacci numbers </h1>
+</body>
+</html>

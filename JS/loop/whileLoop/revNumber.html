@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function main(){
+            let num = 4512 ;
+            let rev = '' ;
+            while(num>0){
+                let digit = num % 10 ;
+                rev = rev + digit ;
+                num = Math.trunc(num /10)
+            }
+
+            rev = Number(rev) ;
+
+            console.log(rev);
+        }
+        main() ;
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

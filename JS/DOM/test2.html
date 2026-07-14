@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="header" class="h1tag">This Is Heading</h1>
+    <button onclick="changeContent()">Click</button>
+    <script>
+        let h1Tag = document.getElementById('header')
+        console.log(h1Tag);
+        
+
+        function changeContent(){
+            h1Tag.textContent = 'Happy DOM' ;
+        }
+    </script>
+</body>
+</html>

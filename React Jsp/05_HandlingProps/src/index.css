@@ -1,0 +1,17 @@
+body{
+  margin:0;
+}
+
+#root{
+  min-height:100vh;
+  background:#333;
+  color:white;
+}
+.card .card-header{
+  background-color: #444 ;
+}
+
+.navbar{
+  background-color:#444;
+}
+

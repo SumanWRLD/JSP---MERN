@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let units = Number(prompt("Enter units: ")) ;
+        let amount = 0 ;
+
+        if(units <= 200 ) {
+            console.log(`Hey user you have consumed ${units} and Your total  amount is ${amount}rs` );
+        }  
+        else if(units >200 && units <= 250){
+            amount = (units-200) * 3 ;
+            console.log(`Hey user you have consumed ${units} and Your total  amount is ${amount}rs` );
+        }
+        else if(units>250 && units<=300){
+            amount = 50*3 + (units-250)*5 ;
+            console.log(`Hey user you have consumed ${units} and Your total  amount is ${amount}rs` );
+        }
+        else if(units>300){
+            amount = 50*3+50*5 +(units-300)*7;
+            console.log(`Hey user you have consumed ${units} and Your total  amount is ${amount}rs` );
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
